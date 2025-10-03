@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadSphere - Book reviews, recommendations, and discussion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <span class="logo">📖</span>
+                    <span class="brand-name">ReadSphere</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#browse" class="nav-link">Browse</a>
+                    <a href="#lists" class="nav-link">Lists</a>
+                    <a href="#quotes" class="nav-link">Quotes</a>
+                    <a href="#community" class="nav-link">Community</a>
+                </div>
+                <div class="nav-actions">
+                    <div class="foundation-logo">
+                        <img src="logo3.png" alt="Caliph World Foundation" class="foundation-logo-img">
+                    </div>
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover & read more</h1>
+                <p class="hero-subtitle">Tell us what titles or genres you've enjoyed in the past, and we'll give you surprisingly insightful recommendations.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large">Continue with Amazon</button>
+                    <button class="btn btn-outline btn-large">Continue with Apple</button>
+                    <button class="btn btn-secondary btn-large">Sign up with email</button>
+                </div>
+                <p class="hero-terms">By creating an account, you agree to the ReadSphere <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+                <p class="hero-login">Already a member? <a href="#">Sign In</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Book Section 2 -->
+    <section class="featured-book">
+        <div class="container">
+            <div class="featured-book-content">
+                <div class="book-cover">
+                    <img src="book1.jpg" alt="Ulysses by James Joyce" class="book-image">
+                </div>
+                <div class="book-details">
+                    <h2 class="book-title">ULYSSES</h2>
+                    <p class="book-author">by JAMES JOYCE</p>
+                    <p class="book-subtitle">The greatest book of all time</p>
+                    <p class="book-description">
+                        Set in Dublin, the novel follows a day in the life of Leopold Bloom, an advertising
+                        salesman, as he navigates the city. The narrative, heavily influenced by Homer's Odyssey,
+                        explores themes of identity, heroism, and the complexities of everyday life. It is renowned
+                        for its stream-of-consciousness style and complex structure, making it a challenging but
+                        rewarding read.
+                    </p>
+                    <div class="book-actions">
+                        <button class="btn btn-primary btn-large">Read Now</button>
+                        <button class="btn btn-outline btn-large" onclick="openDetails()">Details</button>
+                        <button class="btn btn-secondary btn-large" onclick="addBookToList({ id: Date.now(), title: 'ULYSSES', author: 'JAMES JOYCE', genre: 'Classic' })">Add to Reading List</button>
+                    </div>
+                    <div class="book-stats">
+                        <div class="stat">
+                            <span class="stat-number">4.4</span>
+                            <span class="stat-label">Rating</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">56.8k</span>
+                            <span class="stat-label">Reviews</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1.1M</span>
+                            <span class="stat-label">Readers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Book Section -->
+    <section class="featured-book">
+        <div class="container">
+            <div class="featured-book-content">
+                <div class="book-cover">
+                    <img src="img1.jpeg" alt="The Forgotten Scientists Who Changed the World by Dr. Amjad Wafa" class="book-image">
+                </div>
+                <div class="book-details">
+                    <h2 class="book-title">THE FORGOTTEN SCIENTISTS WHO CHANGED THE WORLD</h2>
+                    <p class="book-author">by DR. AMJAD WAFA</p>
+                    <p class="book-subtitle">Rediscovering a Lost Legacy</p>
+                    <p class="book-description">
+                        Discover the untold stories of brilliant scientists whose groundbreaking contributions 
+                        have been overlooked by history. This remarkable book unveils the hidden legacy of 
+                        extraordinary minds who shaped our world through their innovative discoveries and 
+                        revolutionary thinking.
+                    </p>
+                    <div class="book-actions">
+                        <button class="btn btn-primary btn-large">Read Now</button>
+                        <button class="btn btn-outline btn-large" onclick="openDetails()">Details</button>
+                        <button class="btn btn-secondary btn-large">Add to Reading List</button>
+                    </div>
+                    <div class="book-stats">
+                        <div class="stat">
+                            <span class="stat-number">4.8</span>
+                            <span class="stat-label">Rating</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1,247</span>
+                            <span class="stat-label">Reviews</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15.2k</span>
+                            <span class="stat-label">Readers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-content">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Deciding what to read next?</h3>
+                        <p>You're in the right place. Tell us what titles or genres you've enjoyed in the past, and we'll give you surprisingly insightful recommendations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>What are your friends reading?</h3>
+                        <p>Chances are your friends are discussing their favorite (and least favorite) books on ReadSphere.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>What will <em>you</em> discover?</h3>
+                        <p>Find your next favorite book through personalized recommendations and community insights.</p>
+                    </div>
+                </div>
+                <div class="signup-section">
+                    <div class="signup-card">
+                        <div class="signup-tabs">
+                            <button class="tab-btn active" onclick="switchTab('signup')">Sign Up</button>
+                            <button class="tab-btn" onclick="switchTab('signin')">Sign In</button>
+                        </div>
+                        
+                        <!-- Sign Up Form -->
+                        <div id="signup-form" class="form-container active">
+                            <h3>Join ReadSphere Today</h3>
+                            <p>Connect with millions of readers worldwide and discover your next favorite book.</p>
+                            <form class="signup-form">
+                                <div class="form-group">
+                                    <input type="text" placeholder="Full Name" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" placeholder="Email Address" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="password" placeholder="Password" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="password" placeholder="Confirm Password" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" required>
+                                        <span class="checkmark"></span>
+                                        I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                            </form>
+                            <div class="social-signup">
+                                <p>Or sign up with:</p>
+                                <div class="social-buttons">
+                                    <button class="social-btn google">
+                                        <i class="fab fa-google"></i>
+                                        Google
+                                    </button>
+                                    <button class="social-btn facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                        Facebook
+                                    </button>
+                                    <button class="social-btn apple">
+                                        <i class="fab fa-apple"></i>
+                                        Apple
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Sign In Form -->
+                        <div id="signin-form" class="form-container">
+                            <h3>Welcome Back</h3>
+                            <p>Sign in to your ReadSphere account to continue your reading journey.</p>
+                            <form class="signin-form">
+                                <div class="form-group">
+                                    <input type="email" placeholder="Email Address" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="password" placeholder="Password" class="form-input" required>
+                                </div>
+                                <div class="form-options">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                        Remember me
+                                    </label>
+                                    <a href="#" class="forgot-link">Forgot password?</a>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+                            </form>
+                            <div class="social-signup">
+                                <p>Or sign in with:</p>
+                                <div class="social-buttons">
+                                    <button class="social-btn google">
+                                        <i class="fab fa-google"></i>
+                                        Google
+                                    </button>
+                                    <button class="social-btn facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                        Facebook
+                                    </button>
+                                    <button class="social-btn apple">
+                                        <i class="fab fa-apple"></i>
+                                        Apple
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="signup-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-book"></i>
+                                <span>Access to millions of books</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-users"></i>
+                                <span>Join reading communities</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-star"></i>
+                                <span>Personalized recommendations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reading List Section -->
+    <section class="reading-list-section">
+        <div class="container">
+            <h2 class="section-title">My Reading List</h2>
+            <div class="reading-list-controls">
+                <button class="btn btn-outline" onclick="showAddBookForm()">Add Book</button>
+                <button class="btn btn-secondary" onclick="clearReadingList()">Clear List</button>
+            </div>
+            <div class="reading-list-container">
+                <div id="reading-list" class="reading-list">
+                    <div class="empty-state">
+                        <i class="fas fa-book-open"></i>
+                        <h3>Your reading list is empty</h3>
+                        <p>Start adding books to track your reading journey</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Discovery Section -->
+    <section class="book-discovery">
+        <div class="container">
+            <h2 class="section-title">What will <em>you</em> discover?</h2>
+            <div class="discovery-examples">
+                <div class="discovery-card">
+                    <div class="user-info">
+                        <div class="user-avatar">D</div>
+                        <span>Because Deborah liked…</span>
+                    </div>
+                    <div class="liked-books">
+                        <div class="book-mini">A Gentleman in Moscow by Amor Towles</div>
+                        <div class="book-mini">The Dutch House by Ann Patchett</div>
+                        <div class="book-mini">Demon Copperhead by Barbara Kingsolver</div>
+                        <div class="book-mini">The Heaven & Earth Grocery Store by James McBride</div>
+                    </div>
+                    <div class="discovery-result">
+                        <span>She discovered:</span>
+                        <div class="discovered-genre">Historical Fiction</div>
+                        <div class="discovered-book">Trust by Hernan Diaz</div>
+                    </div>
+                </div>
+                <div class="discovery-card">
+                    <div class="user-info">
+                        <div class="user-avatar">S</div>
+                        <span>Because Shomeret liked…</span>
+                    </div>
+                    <div class="liked-books">
+                        <div class="book-mini">Gather Me by Glory Edim</div>
+                        <div class="book-mini">This Motherless Land by Nikki May</div>
+                        <div class="book-mini">The Mighty Red by Louise Erdrich</div>
+                        <div class="book-mini">Colored Television by Danzy Senna</div>
+                    </div>
+                    <div class="discovery-result">
+                        <span>She discovered:</span>
+                        <div class="discovered-genre">Contemporary Fiction</div>
+                        <div class="discovered-book">Skin & Bones by Renée Watson</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Browse Section -->
+    <section id="browse" class="browse-section">
+        <div class="container">
+            <h2 class="section-title">Search and browse books</h2>
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for books, authors, or genres..." class="search-input" id="main-search">
+                    <button class="search-btn">Search</button>
+                </div>
+                <div class="search-filters">
+                    <select class="filter-select">
+                        <option value="">All Genres</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="nonfiction">Nonfiction</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="romance">Romance</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="sci-fi">Science Fiction</option>
+                        <option value="biography">Biography</option>
+                    </select>
+                    <select class="filter-select">
+                        <option value="">All Years</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="2020">2020</option>
+                    </select>
+                    <select class="filter-select">
+                        <option value="">All Languages</option>
+                        <option value="english">English</option>
+                        <option value="spanish">Spanish</option>
+                        <option value="french">French</option>
+                        <option value="arabic">Arabic</option>
+                    </select>
+                </div>
+            </div>
+            
+
+            <div class="genres-grid">
+                <div class="genre-card">Art</div>
+                <div class="genre-card">Biography</div>
+                <div class="genre-card">Business</div>
+                <div class="genre-card">Children's</div>
+                <div class="genre-card">Christian</div>
+                <div class="genre-card">Classics</div>
+                <div class="genre-card">Comics</div>
+                <div class="genre-card">Cookbooks</div>
+                <div class="genre-card">Ebooks</div>
+                <div class="genre-card">Fantasy</div>
+                <div class="genre-card">Fiction</div>
+                <div class="genre-card">Graphic Novels</div>
+                <div class="genre-card">Historical Fiction</div>
+                <div class="genre-card">History</div>
+                <div class="genre-card">Horror</div>
+                <div class="genre-card">Memoir</div>
+                <div class="genre-card">Music</div>
+                <div class="genre-card">Mystery</div>
+                <div class="genre-card">Nonfiction</div>
+                <div class="genre-card">Poetry</div>
+                <div class="genre-card">Psychology</div>
+                <div class="genre-card">Romance</div>
+                <div class="genre-card">Science</div>
+                <div class="genre-card">Science Fiction</div>
+                <div class="genre-card">Self Help</div>
+                <div class="genre-card">Sports</div>
+                <div class="genre-card">Thriller</div>
+                <div class="genre-card">Travel</div>
+                <div class="genre-card">Young Adult</div>
+                <div class="genre-card">More genres</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section id="quotes" class="quotes-section">
+        <div class="container">
+            <h2 class="section-title">Inspirational Quotes</h2>
+            <div class="quotes-grid">
+                <div class="quote-card">
+                    <blockquote>"Be yourself; everyone else is already taken."</blockquote>
+                    <cite>― Oscar Wilde</cite>
+                </div>
+                <div class="quote-card">
+                    <blockquote>"I'm selfish, impatient and a little insecure. I make mistakes, I am out of control and at times hard to handle. But if you can't handle me at my worst, then you sure as hell don't deserve me at my best."</blockquote>
+                    <cite>― Marilyn Monroe</cite>
+                </div>
+                <div class="quote-card">
+                    <blockquote>"So many books, so little time."</blockquote>
+                    <cite>― Frank Zappa</cite>
+                </div>
+                <div class="quote-card">
+                    <blockquote>"Two things are infinite: the universe and human stupidity; and I'm not sure about the universe."</blockquote>
+                    <cite>― Albert Einstein</cite>
+                </div>
+                <div class="quote-card">
+                    <blockquote>"A room without books is like a body without a soul."</blockquote>
+                    <cite>― Marcus Tullius Cicero</cite>
+                </div>
+                <div class="quote-card">
+                    <blockquote>"Be who you are and say what you feel, because those who mind don't matter, and those who matter don't mind."</blockquote>
+                    <cite>― Bernard M. Baruch</cite>
+                </div>
+            </div>
+            <div class="quotes-categories">
+                <a href="#" class="quote-category">Best quotes</a>
+                <a href="#" class="quote-category">Love quotes</a>
+                <a href="#" class="quote-category">Inspirational quotes</a>
+                <a href="#" class="quote-category">Funny quotes</a>
+                <a href="#" class="quote-category">Motivational quotes</a>
+                <a href="#" class="quote-category">Life quotes</a>
+                <a href="#" class="quote-category">Friends quotes</a>
+                <a href="#" class="quote-category">Positive quotes</a>
+                <a href="#" class="quote-category">More quotes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Lists Section -->
+    <section id="lists" class="lists-section">
+        <div class="container">
+            <h2 class="section-title">Love lists?</h2>
+            <div class="lists-grid">
+                <div class="list-card">
+                    <h3>Best Crime & Mystery Books</h3>
+                    <div class="list-books">
+                        <div class="book-item">The Girl With the Dragon Tattoo by Stieg Larsson</div>
+                        <div class="book-item">And Then There Were None by Agatha Christie</div>
+                        <div class="book-item">Angels & Demons by Dan Brown</div>
+                        <div class="book-item">Rebecca by Daphne du Maurier</div>
+                    </div>
+                    <div class="list-stats">7,285 books | 15,430 voters</div>
+                </div>
+                <div class="list-card">
+                    <h3>Best Books of the 20th Century</h3>
+                    <div class="list-books">
+                        <div class="book-item">To Kill a Mockingbird by Harper Lee</div>
+                        <div class="book-item">Harry Potter and the Philosopher's Stone by J.K. Rowling</div>
+                        <div class="book-item">The Great Gatsby by F. Scott Fitzgerald</div>
+                        <div class="book-item">Animal Farm by George Orwell</div>
+                    </div>
+                    <div class="list-stats">7,789 books | 49,748 voters</div>
+                </div>
+                <div class="list-card">
+                    <h3>Best for Book Clubs</h3>
+                    <div class="list-books">
+                        <div class="book-item">The Help by Kathryn Stockett</div>
+                        <div class="book-item">The Kite Runner by Khaled Hosseini</div>
+                        <div class="book-item">Water for Elephants by Sara Gruen</div>
+                        <div class="book-item">The Book Thief by Markus Zusak</div>
+                    </div>
+                    <div class="list-stats">14,395 books | 18,202 voters</div>
+                </div>
+            </div>
+            <div class="lists-actions">
+                <a href="#" class="btn btn-outline">More book lists</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards-section">
+        <div class="container">
+            <h2 class="section-title">ReadSphere Choice Awards: Readers' Favorite Books 2024</h2>
+            <div class="awards-grid">
+                <div class="award-category">Readers' Favorite 2024</div>
+                <div class="award-category">Readers' Favorite Fiction</div>
+                <div class="award-category">Readers' Favorite Historical Fiction</div>
+                <div class="award-category">Readers' Favorite Mystery & Thriller</div>
+                <div class="award-category">Readers' Favorite Romance</div>
+                <div class="award-category">Readers' Favorite Romantasy</div>
+                <div class="award-category">Readers' Favorite Fantasy</div>
+                <div class="award-category">Readers' Favorite Science Fiction</div>
+                <div class="award-category">Readers' Favorite Horror</div>
+                <div class="award-category">Readers' Favorite Debut Novel</div>
+                <div class="award-category">Readers' Favorite Audiobook</div>
+                <div class="award-category">Readers' Favorite Young Adult Fantasy</div>
+                <div class="award-category">Readers' Favorite Young Adult Fiction</div>
+                <div class="award-category">Readers' Favorite Nonfiction</div>
+                <div class="award-category">Readers' Favorite Memoir</div>
+                <div class="award-category">Readers' Favorite History & Biography</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Are you an author or a publisher?</h4>
+                    <p>Gain access to a massive audience of book lovers. ReadSphere is a great place to promote your books.</p>
+                    <div class="footer-actions">
+                        <a href="#" class="btn btn-outline">Author program</a>
+                        <a href="#" class="btn btn-outline">Advertise</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h5>Company</h5>
+                        <ul>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Terms</a></li>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Interest Based Ads</a></li>
+                            <li><a href="#">Ad Preferences</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h5>Work with us</h5>
+                        <ul>
+                            <li><a href="#">Authors</a></li>
+                            <li><a href="#">Advertise</a></li>
+                            <li><a href="#">Authors & ads blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h5>Connect</h5>
+                        <div class="instagram-logo-section">
+                            <a href="https://www.instagram.com/caliph_life_school/?hl=en" target="_blank" class="instagram-logo-link">
+                                <i class="fab fa-instagram instagram-logo"></i>
+                                <span>Follow us on Instagram</span>
+                            </a>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i> ReadSphere on Facebook</a>
+                            <a href="#"><i class="fab fa-twitter"></i> ReadSphere on Twitter</a>
+                            <a href="https://www.instagram.com/caliph_life_school/?hl=en" target="_blank"><i class="fab fa-instagram"></i> ReadSphere on Instagram</a>
+                            <a href="#"><i class="fab fa-linkedin"></i> ReadSphere on LinkedIn</a>
+                        </div>
+                        <div class="app-links">
+                            <a href="#"><i class="fab fa-apple"></i> Download app for iOS</a>
+                            <a href="#"><i class="fab fa-android"></i> Download app for Android</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ReadSphere, Inc. | Mobile version</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
